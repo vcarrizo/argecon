@@ -3,9 +3,52 @@
   "Ámbito",
   "iProfesional",
   "Infobae",
+  "Clarín",
   "Bloomberg Línea"
  ],
  "items": [
+  {
+   "title": "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento de despidos y alarma en las fábricas",
+   "link": "https://www.infobae.com/economia/2026/11/29/se-profundiza-la-crisis-de-un-sector-clave-del-agro-desplome-de-ventas-aumento-de-despidos-y-alarma-en-las-fabricas/",
+   "source": "Infobae",
+   "pubDate": "2026-11-29T23:05:19+00:00"
+  },
+  {
+   "title": "Inteligencia Artificial: 7 recomendaciones  para que los países en desarrollo no pierdan el tren",
+   "link": "https://www.infobae.com/economia/2026/11/29/inteligencia-artificial-7-recomendaciones-para-que-los-paises-en-desarrollo-no-pierdan-el-tren/",
+   "source": "Infobae",
+   "pubDate": "2026-11-29T22:52:40+00:00"
+  },
+  {
+   "title": "Las luces amarillas que dos gigantes de Wall Street encendieron para el plan Caputo",
+   "link": "https://www.iprofesional.com/finanzas/470062-que-anticipa-el-gigante-barclays-para-dolar-y-bonos-en-argentna",
+   "source": "iProfesional",
+   "pubDate": "2026-11-29T22:00:00+00:00"
+  },
+  {
+   "title": "Qué factores pueden limitar el impulso exportador del agro, la energía y la minería argentinas",
+   "link": "https://www.infobae.com/economia/2026/11/29/que-factores-pueden-limitar-el-impulso-exportador-del-agro-la-energia-y-la-mineria-argentinas/",
+   "source": "Infobae",
+   "pubDate": "2026-11-29T21:20:37+00:00"
+  },
+  {
+   "title": "El salario real cayó hasta 24% desde fines de 2023 cuando se descuentan los gastos fijos del hogar",
+   "link": "https://www.infobae.com/economia/2026/11/29/el-salario-real-cayo-hasta-24-desde-fines-de-2023-cuando-se-descuentan-los-gastos-fijos-del-hogar/",
+   "source": "Infobae",
+   "pubDate": "2026-11-29T20:54:52+00:00"
+  },
+  {
+   "title": "Cayó la venta de electrodomésticos pese a que bajaron los precios por la importación y el contrabando",
+   "link": "https://www.clarin.com/economia/cayo-venta-electrodomesticos-pese-bajaron-precios-importacion-contrabando_0_biK4zHXQgN.html",
+   "source": "Clarín",
+   "pubDate": "2026-11-29T20:17:55+00:00"
+  },
+  {
+   "title": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
+   "link": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
+   "source": "Infobae",
+   "pubDate": "2026-11-29T20:04:48+00:00"
+  },
   {
    "title": "Crisis salarial: siete de cada diez trabajadores argentinos no cubren la canasta básica familiar",
    "link": "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542",
@@ -29,12 +72,6 @@
    "link": "https://www.ambito.com/economia/cuanto-cuesta-viajar-santiago-del-estero-ver-boca-vs-platense-la-final-la-copa-argentina-n6349979",
    "source": "Ámbito",
    "pubDate": "2026-11-29T17:00:00+00:00"
-  },
-  {
-   "title": "El salario real cayó hasta 24% desde fines de 2023 cuando se descuentan los gastos fijos del hogar",
-   "link": "https://www.infobae.com/economia/2026/11/29/el-salario-real-cayo-hasta-24-desde-fines-de-2023-cuando-se-descuentan-los-gastos-fijos-del-hogar/",
-   "source": "Infobae",
-   "pubDate": "2026-11-29T16:24:00+00:00"
   },
   {
    "title": "Cómo funciona el programa creado en la Argentina para dar una segunda vida a las baterías de litio, antes de reciclarlas",
@@ -61,18 +98,6 @@
    "pubDate": "2026-11-29T14:10:00+00:00"
   },
   {
-   "title": "Argentina LNG: mañana arranca el camino de Vaca Muerta al mercado global de gas",
-   "link": "https://www.infobae.com/economia/2026/11/29/argentina-lng-manana-arranca-el-camino-de-vaca-muerta-al-mercado-global-de-gas/",
-   "source": "Infobae",
-   "pubDate": "2026-11-29T13:18:35+00:00"
-  },
-  {
-   "title": "Viajó a Brasil y mostró los precios de las bebidas en un supermercado: ¿son más baratas o más caras que en la Argentina?",
-   "link": "https://www.infobae.com/economia/2026/11/29/viajo-a-brasil-y-mostro-los-precios-de-las-bebidas-en-un-supermercado-son-mas-baratas-o-mas-caras-que-en-la-argentina/",
-   "source": "Infobae",
-   "pubDate": "2026-11-29T13:06:23+00:00"
-  },
-  {
    "title": "Argentina quedó fuera de las 100 economías con mayor crecimiento proyectado para 2026, según datos del FMI",
    "link": "https://www.ambito.com/economia/argentina-quedo-fuera-las-100-s-mayor-crecimiento-proyectado-2026-segun-datos-del-fmi-n6350474",
    "source": "Ámbito",
@@ -83,12 +108,6 @@
    "link": "https://www.ambito.com/economia/viajar-sera-mas-caro-diciembre-el-subte-rozara-los-2000-y-vuelven-subir-los-colectivos-n6350473",
    "source": "Ámbito",
    "pubDate": "2026-11-29T12:44:59+00:00"
-  },
-  {
-   "title": "Más madera para el euríbor: sube en noviembre al 3,31% y eleva en 1.240 euros anuales el coste medio de las hipotecas tras dispararse un 49% en un año",
-   "link": "https://www.infobae.com/espana/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/",
-   "source": "Infobae",
-   "pubDate": "2026-11-29T11:49:20+00:00"
   },
   {
    "title": "A qué hora abren y cierran las urnas hoy 29 de noviembre en las elecciones 2026 de Ecuador",
@@ -127,7 +146,7 @@
    "pubDate": "2026-11-29T08:00:00+00:00"
   },
   {
-   "title": "¿Por qué hay dudas sobre la IA en los mercados?Esto ve un gigante de la gestión de fondos",
+   "title": "¿Por qué hay dudas sobre la IA en los mercados? Esto ve un gigante de la gestión de fondos",
    "link": "https://www.bloomberglinea.com/mercados/por-que-hay-dudas-sobre-la-ia-en-los-mercadosesto-ve-un-gigante-de-la-gestion-de-fondos/",
    "source": "Bloomberg Línea",
    "pubDate": "2026-11-29T08:00:00+00:00"
@@ -137,12 +156,6 @@
    "link": "https://www.iprofesional.com/economia/470369-las-alternativas-de-milei-y-caputo-para-pagar-el-vencimiento-de-deuda-de-enero",
    "source": "iProfesional",
    "pubDate": "2026-11-29T07:59:00+00:00"
-  },
-  {
-   "title": "El Gobierno atravesó con éxito el vendaval externo: calmó al dólar y enfrenta el año electoral con otra energía",
-   "link": "https://www.infobae.com/economia/2026/11/29/el-gobierno-atraveso-con-exito-el-vendaval-externo-calmo-al-dolar-y-enfrenta-el-ano-electoral-con-otra-energia/",
-   "source": "Infobae",
-   "pubDate": "2026-11-29T05:25:29+00:00"
   },
   {
    "title": "Daniel Marx, sobre el 2001: \"No sé si había conciencia de la profundidad del problema en la Argentina\"",
@@ -163,12 +176,6 @@
    "pubDate": "2026-11-29T03:00:00+00:00"
   },
   {
-   "title": "La tablita comparativa de precios de Caputo: \"Pasamos a tener los de un país normal\"",
-   "link": "https://www.iprofesional.com/economia/470360-la-tablita-comparativa-de-precios-de-caputo-pasamos-a-tener-los-de-un-pais-normal",
-   "source": "iProfesional",
-   "pubDate": "2026-11-28T22:00:00+00:00"
-  },
-  {
    "title": "México mantiene el subsidio al diésel, pero recorta el apoyo",
    "link": "https://www.bloomberglinea.com/latinoamerica/mexico-mantiene-el-subsidio-al-diesel-pero-recorta-el-apoyo/",
    "source": "Bloomberg Línea",
@@ -179,12 +186,6 @@
    "link": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-tiene-proyectos-de-infraestructura-pero-enfrenta-tres-grandes-obstaculos-para-ejecutarlos/",
    "source": "Bloomberg Línea",
    "pubDate": "2026-11-28T10:00:00+00:00"
-  },
-  {
-   "title": "Brasil: las claves que el mercado seguirá de cerca tras la llegada de Trabuco a Hacienda",
-   "link": "https://www.bloomberglinea.com/latinoamerica/argentina/brasil-las-claves-que-el-mercado-seguira-de-cerca-tras-la-llegada-de-trabuco-a-hacienda/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-11-28T09:00:00+00:00"
   }
  ]
 }
