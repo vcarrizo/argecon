@@ -3,10 +3,75 @@
   "Ámbito",
   "iProfesional",
   "Infobae",
-  "Clarín",
   "Bloomberg Línea"
  ],
  "items": [
+  {
+   "title": "Asado de Navidad y Año Nuevo: cuánto cuesta hacerlo con cerdo y cuánto se ahorra frente al vacuno",
+   "link": "https://www.iprofesional.com/economia/472764-navidad-y-ano-nuevo-hacer-un-asado-de-cerdo-cuesta-hasta-un-45-por-ciento-menos-que-uno-vacuno",
+   "source": "iProfesional",
+   "pubDate": "2026-12-20T13:51:00+00:00"
+  },
+  {
+   "title": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
+   "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
+   "source": "Ámbito",
+   "pubDate": "2026-12-20T13:08:00+00:00"
+  },
+  {
+   "title": "Menos dólares para el Gobierno en 2027: empresas y provincias reducen la emisión de deuda por el riesgo político",
+   "link": "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/",
+   "source": "Infobae",
+   "pubDate": "2026-12-20T12:57:43+00:00"
+  },
+  {
+   "title": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar el año electoral",
+   "link": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
+   "source": "Infobae",
+   "pubDate": "2026-12-20T12:38:58+00:00"
+  },
+  {
+   "title": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
+   "link": "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
+   "source": "Infobae",
+   "pubDate": "2026-12-20T12:05:17+00:00"
+  },
+  {
+   "title": "Plazo fijo: cuánto podés ganar si invertís $1.500.000 en 30, 60 o 90 días",
+   "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-podes-ganar-si-invertis-1500000-30-60-o-90-dias-n6357333",
+   "source": "Ámbito",
+   "pubDate": "2026-12-20T11:00:00+00:00"
+  },
+  {
+   "title": "La deuda comercial de PDVSA debería quedar detrás de los bonistas en una reestructuración: economista",
+   "link": "https://www.bloomberglinea.com/latinoamerica/venezuela/la-deuda-comercial-de-pdvsa-deberia-quedar-detras-de-los-bonistas-en-una-reestructuracion-economista/",
+   "source": "Bloomberg Línea",
+   "pubDate": "2026-12-20T11:00:00+00:00"
+  },
+  {
+   "title": "¿Puede volver el cepo al dólar en 2027? La advertencia de un ex FMI",
+   "link": "https://www.iprofesional.com/economia/472388-cepo-al-dolar-que-puede-pasar-en-2027-segun-un-ex-fmi",
+   "source": "iProfesional",
+   "pubDate": "2026-12-20T10:51:00+00:00"
+  },
+  {
+   "title": "Deuda 2027, los dólares que deberá pagar Argentina y cuándo vencen",
+   "link": "https://www.iprofesional.com/economia/472384-cuanto-debe-pagar-argentina-por-la-deuda-en-2027",
+   "source": "iProfesional",
+   "pubDate": "2026-12-20T10:43:00+00:00"
+  },
+  {
+   "title": "Plazo fijo de $600.000: cuánto pagan los bancos en 30 y 60 días",
+   "link": "https://www.iprofesional.com/finanzas/471914-cuanto-rinde-un-plazo-fijo-de-600000-en-30-dias",
+   "source": "iProfesional",
+   "pubDate": "2026-12-20T10:15:00+00:00"
+  },
+  {
+   "title": "La natalidad se desploma casi 50% en Argentina y golpea a la industria de ropa infantil",
+   "link": "https://www.iprofesional.com/negocios/472191-la-natalidad-se-desploma-y-golpea-a-la-industria-de-ropa-infantil",
+   "source": "iProfesional",
+   "pubDate": "2026-12-20T10:11:00+00:00"
+  },
   {
    "title": "Ejecutivo clave de Goldman Sachs anticipa un alza de bonos y acciones y una caída del petróleo en 2027",
    "link": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
@@ -18,12 +83,6 @@
    "link": "https://www.bloomberglinea.com/estilo-de-vida/de-mi-pobre-angelito-al-grinch-peliculas-de-navidad-preferidas-segun-deutsche-bank/",
    "source": "Bloomberg Línea",
    "pubDate": "2026-12-20T05:01:00+00:00"
-  },
-  {
-   "title": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar al año electoral",
-   "link": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
-   "source": "Infobae",
-   "pubDate": "2026-12-20T04:06:16+00:00"
   },
   {
    "title": "Clima de Negocios: Marcelo Mindlin, el zar de un imperio energético que participa en mega proyectos por más de USD 40.000 millones",
@@ -44,12 +103,6 @@
    "pubDate": "2026-12-20T03:29:48+00:00"
   },
   {
-   "title": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
-   "link": "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
-   "source": "Infobae",
-   "pubDate": "2026-12-20T03:29:22+00:00"
-  },
-  {
    "title": "Los desafíos de una transformación todavía incompleta",
    "link": "https://www.infobae.com/opinion/2026/12/20/los-desafios-de-una-transformacion-todavia-incompleta/",
    "source": "Infobae",
@@ -60,12 +113,6 @@
    "link": "https://www.infobae.com/opinion/2026/12/20/inestabilidad-financiera/",
    "source": "Infobae",
    "pubDate": "2026-12-20T03:28:28+00:00"
-  },
-  {
-   "title": "A 3 años de Gobierno: lo que se logró vs lo que falta",
-   "link": "https://www.infobae.com/opinion/2026/12/20/a-3-anos-de-gobierno-lo-que-se-logro-vs-lo-que-falta/",
-   "source": "Infobae",
-   "pubDate": "2026-12-20T03:28:09+00:00"
   },
   {
    "title": "Las 4 trabas del cepo que el FMI todavía pide desarmar antes de liberar el mercado",
@@ -86,12 +133,6 @@
    "pubDate": "2026-12-19T23:26:00+00:00"
   },
   {
-   "title": "Menos impuestos al crédito: cómo es la propuesta de la Fundación Mediterránea que recupera una idea de Ahora 12",
-   "link": "https://www.clarin.com/economia/impuestos-credito-propuesta-fundacion-mediterranea-recupera-idea-ahora-12_0_cSj4tYdTh7.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T23:09:17+00:00"
-  },
-  {
    "title": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre",
    "link": "https://www.ambito.com/economia/19-12-2026-m-plazo-fijo-30-dias-que-bancos-pagan-tasas-encima-la-inflacion-noviembre-n6357173",
    "source": "Ámbito",
@@ -104,22 +145,10 @@
    "pubDate": "2026-12-19T22:52:00+00:00"
   },
   {
-   "title": "La paradoja del modelo: en la cordillera hay más actividad, pero también mayor desocupación",
-   "link": "https://www.clarin.com/economia/paradoja-modelo-cordillera-actividad-mayor-desocupacion_0_mZSa0yfdki.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T22:49:14+00:00"
-  },
-  {
    "title": "Ex director del BCRA cuestionó el swap con EE.UU. por u$s20.000 millones y dejó una alerta",
    "link": "https://www.iprofesional.com/actualidad/472746-ex-director-del-bcra-cuestiono-el-swap-con-ee-uu-por-us20-000-millones-y-dejo-una-alerta",
    "source": "iProfesional",
    "pubDate": "2026-12-19T22:02:00+00:00"
-  },
-  {
-   "title": "El Gobierno de Milei abre el juego a privados para construir un nuevo reactor nuclear",
-   "link": "https://www.clarin.com/economia/gobierno-milei-abre-juego-privados-construir-nuevo-reactor-nuclear_0_oY6afCcBqb.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T20:04:50+00:00"
   },
   {
    "title": "JP Morgan puso la lupa en 5 acciones argentinas con un potencial de suba de hasta 220%",
@@ -132,18 +161,6 @@
    "link": "https://www.bloomberglinea.com/actualidad/ucrania-afirma-haber-atacado-la-refineria-de-ilsky-en-el-sur-de-rusia/",
    "source": "Bloomberg Línea",
    "pubDate": "2026-12-19T18:07:41+00:00"
-  },
-  {
-   "title": "El Gobierno convoca a licitación para construir Atucha III con fondos privados: podría ganar una empresa de EE.UU.",
-   "link": "https://www.clarin.com/energia-y-mineria/gobierno-convoca-licitacion-construir-atucha-iii-fondos-privados-podria-ganar-empresa-eeuu_0_8xTXUhE3Tz.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T18:05:37+00:00"
-  },
-  {
-   "title": "El G-20 salió al rescate de una crisis global una vez : ¿podrá de nuevo si hace falta?",
-   "link": "https://www.clarin.com/economia/g-20-salio-rescate-crisis-global-vez-podra-nuevo-hace-falta_0_8Cs6JYnFR0.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T17:00:20+00:00"
   },
   {
    "title": "Las tres grandes secuelas que dejó la crisis de 2001 en la economía y que aún persisten 25 años después",
@@ -168,24 +185,6 @@
    "link": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
    "source": "Bloomberg Línea",
    "pubDate": "2026-12-19T14:53:42+00:00"
-  },
-  {
-   "title": "Congreso de Colombia aprueba reforma tributaria y Cámara revive impuesto a la riqueza",
-   "link": "https://www.bloomberglinea.com/mercados/congreso-de-colombia-aprueba-reforma-tributaria-y-camara-revive-impuesto-a-la-riqueza/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-19T13:18:26+00:00"
-  },
-  {
-   "title": "Los otros impactos del RIGI, más allá de la promesa de inversión",
-   "link": "https://www.clarin.com/economia/impactos-rigi-alla-promesa-inversion_0_ZizCy2FPsH.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T12:10:40+00:00"
-  },
-  {
-   "title": "La historia íntima de Marcos Galperin: paranoia, redes, éxito y todos los secretos de la biografía no autorizada del fundador de Mercado Libre",
-   "link": "https://www.clarin.com/economia/galperin-biografia-autorizada-fundador-mercado-libre_0_758IAfg5G2.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-19T11:48:59+00:00"
   }
  ]
 }
