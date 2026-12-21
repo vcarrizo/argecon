@@ -3,14 +3,69 @@
   "Ámbito",
   "iProfesional",
   "Infobae",
+  "Clarín",
   "Bloomberg Línea"
  ],
  "items": [
+  {
+   "title": "Caputo advirtió que \"el Banco Central se va a defender si lo atacan\" y detalló el blindaje financiero para 2027",
+   "link": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
+   "source": "Infobae",
+   "pubDate": "2026-12-21T00:39:20+00:00"
+  },
+  {
+   "title": "Según un Nobel de economía y un execonomista jefe del FMI, la IA aún no se ve en la productividad y puede provocar una recesión global",
+   "link": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+   "source": "Infobae",
+   "pubDate": "2026-12-20T23:27:49+00:00"
+  },
+  {
+   "title": "Plan Bessent: el Gobierno tironea con bancos por la recompra de deuda y el pago a los bonistas en enero",
+   "link": "https://www.clarin.com/economia/plan-bessent-gobierno-tironea-bancos-recompra-deuda-pago-bonistas-enero_0_bcSFVCH37F.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-20T22:16:04+00:00"
+  },
+  {
+   "title": "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este año y quintuplicarse en la próxima década",
+   "link": "https://www.infobae.com/economia/2026/12/20/el-boom-de-la-mineria-las-exportaciones-podrian-alcanzar-un-nuevo-record-este-ano-y-quintuplicarse-en-la-proxima-decada/",
+   "source": "Infobae",
+   "pubDate": "2026-12-20T22:14:42+00:00"
+  },
+  {
+   "title": "Encuesta de bolsillo: baja el porcentaje que no pasa del día 20, pero 81% pierde",
+   "link": "https://www.iprofesional.com/economia/472782-encuesta-de-bolsillo-baja-el-porcentaje-que-no-pasa-del-dia-20-pero-81-pierde",
+   "source": "iProfesional",
+   "pubDate": "2026-12-20T22:11:00+00:00"
+  },
+  {
+   "title": "Riesgo país en baja: qué salió bien para el Gobierno y qué espera la City de cara a 2027",
+   "link": "https://www.clarin.com/economia/riesgo-pais-baja-salio-bien-gobierno-espera-city-cara-2027_0_fHmvCIbLCL.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-20T22:10:51+00:00"
+  },
   {
    "title": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo",
    "link": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
    "source": "Infobae",
    "pubDate": "2026-12-20T21:38:38+00:00"
+  },
+  {
+   "title": "Wall Street le cedió el paso a los toros, de la mano de la recuperación de las tecnológicas",
+   "link": "https://www.ambito.com/economia/wall-street-le-cedio-el-paso-los-toros-la-mano-la-recuperacion-las-tecnologicas-n6357936",
+   "source": "Ámbito",
+   "pubDate": "2026-12-20T21:33:27+00:00"
+  },
+  {
+   "title": "En medio del parate de la industria la UIA se reúne con Caputo: pide que no se rompa el Mercosur",
+   "link": "https://www.clarin.com/economia/medio-parate-industria-uia-reune-caputo-pide-rompa-mercosur_0_jgEFwjucvY.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-20T21:20:24+00:00"
+  },
+  {
+   "title": "El Foro de Davos puso a la salud del cerebro humano en la agenda: el expositor argentino y  las pérdidas que ya se sienten en la economía",
+   "link": "https://www.clarin.com/economia/foro-davos-puso-salud-cerebro-humano-agenda-expositor-argentino-perdidas-sienten-economia_0_ZY0azJHJFW.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-20T20:15:18+00:00"
   },
   {
    "title": "La provincia de Buenos Aires redujo ingresos brutos para cinco sectores industriales: a quiénes aplica",
@@ -61,12 +116,6 @@
    "pubDate": "2026-12-20T14:50:38+00:00"
   },
   {
-   "title": "La baja de la inflación paga: disminuyó el porcentaje de la población que declara no llegar al 20 del mes con sus ingresos",
-   "link": "https://www.infobae.com/economia/2026/12/20/la-baja-de-la-inflacion-paga-disminuyo-el-porcentaje-de-la-poblacion-que-declara-no-llegar-al-20-del-mes-con-sus-ingresos/",
-   "source": "Infobae",
-   "pubDate": "2026-12-20T14:47:46+00:00"
-  },
-  {
    "title": "La inflación mayorista llegó a cero: qué tan cerca está Milei de cumplir su objetivo",
    "link": "https://www.iprofesional.com/economia/472768-la-inflacion-mayorista-llego-a-cero-que-tan-cerca-esta-milei-de-cumplir-su-objetivo",
    "source": "iProfesional",
@@ -83,18 +132,6 @@
    "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
    "source": "Ámbito",
    "pubDate": "2026-12-20T13:08:00+00:00"
-  },
-  {
-   "title": "Menos dólares para el Gobierno en 2027: empresas y provincias reducen la emisión de deuda por el riesgo político",
-   "link": "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/",
-   "source": "Infobae",
-   "pubDate": "2026-12-20T12:57:43+00:00"
-  },
-  {
-   "title": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar el año electoral",
-   "link": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
-   "source": "Infobae",
-   "pubDate": "2026-12-20T12:38:58+00:00"
   },
   {
    "title": "Plazo fijo: cuánto podés ganar si invertís $1.500.000 en 30, 60 o 90 días",
@@ -149,42 +186,6 @@
    "link": "https://www.iprofesional.com/economia/472752-las-4-trabas-del-cepo-que-el-fmi-todavia-pide-desarmar-antes-de-liberar-el-mercado",
    "source": "iProfesional",
    "pubDate": "2026-12-20T01:32:00+00:00"
-  },
-  {
-   "title": "La canasta de servicios públicos subió 6,4% en diciembre y rozó los $310.000: acumula un alza del 1.016% con Milei",
-   "link": "https://www.ambito.com/economia/la-canasta-servicios-publicos-subio-64-diciembre-y-rozo-los-310000-acumula-un-alza-del-1016-milei-n6357769",
-   "source": "Ámbito",
-   "pubDate": "2026-12-20T01:08:00+00:00"
-  },
-  {
-   "title": "El impacto de la Inteligencia Artificial en el empleo: la mayoría de las empresas no piensa en despedir, sino en aumentar productividad",
-   "link": "https://www.ambito.com/economia/el-impacto-la-inteligencia-artificial-el-empleo-la-mayoria-las-empresas-no-piensa-despedir-sino-aumentar-productividad-n6357759",
-   "source": "Ámbito",
-   "pubDate": "2026-12-19T23:26:00+00:00"
-  },
-  {
-   "title": "Ex director del BCRA cuestionó el swap con EE.UU. por u$s20.000 millones y dejó una alerta",
-   "link": "https://www.iprofesional.com/actualidad/472746-ex-director-del-bcra-cuestiono-el-swap-con-ee-uu-por-us20-000-millones-y-dejo-una-alerta",
-   "source": "iProfesional",
-   "pubDate": "2026-12-19T22:02:00+00:00"
-  },
-  {
-   "title": "Ucrania afirma haber atacado la refinería de Ilsky, en el sur de Rusia",
-   "link": "https://www.bloomberglinea.com/actualidad/ucrania-afirma-haber-atacado-la-refineria-de-ilsky-en-el-sur-de-rusia/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-19T18:07:41+00:00"
-  },
-  {
-   "title": "Ecuador habilita bono para más de 57.000 familias afectadas por el fenómeno de El Niño",
-   "link": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-habilita-bono-para-mas-de-57000-familias-afectadas-por-el-fenomeno-de-el-nino/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-19T16:35:55+00:00"
-  },
-  {
-   "title": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
-   "link": "https://www.bloomberglinea.com/actualidad/china-advierte-sobre-los-riesgos-de-una-carrera-sin-control-por-la-inteligencia-artificial/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-19T14:53:42+00:00"
   }
  ]
 }
