@@ -8,82 +8,172 @@
  ],
  "items": [
   {
+   "title": "CDT que por tres años no se cobren podrían “perderse”, De la Espriella sancionó polémica ley",
+   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/cdt-que-por-tres-anos-no-se-cobren-podrian-perderse-de-la-espriella-sanciono-polemica-ley/",
+   "source": "Bloomberg Línea",
+   "pubDate": "2026-12-29T23:04:20+00:00"
+  },
+  {
+   "title": "Cuba sufre su mayor derrumbe económico desde 1993: las tres causas de la crisis y el rol clave del embargo de EEUU",
+   "link": "https://www.ambito.com/economia/cuba-sufre-su-mayor-derrumbe-economico-1993-las-tres-causas-la-crisis-y-el-rol-clave-del-embargo-eeuu-n6360770",
+   "source": "Ámbito",
+   "pubDate": "2026-12-29T23:04:00+00:00"
+  },
+  {
+   "title": "Milei mira más allá de Cuba y juega fichas con Trump buscando mayor respaldo financiero",
+   "link": "https://www.iprofesional.com/politica/473696-milei-mira-mas-alla-de-cuba-y-juega-fichas-con-trump-buscando-mayor-respaldo-financiero",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T22:45:00+00:00"
+  },
+  {
+   "title": "Billeteras virtuales en supermercados: el boom que cambia los hábitos de consumo",
+   "link": "https://www.iprofesional.com/economia/473691-billeteras-virtuales-en-supermercados-por-que-cambian-los-habitos-de-consumo",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T22:11:00+00:00"
+  },
+  {
+   "title": "Aumentó el precio del “pasaporte dorado”: cuánto cuesta el plan que ofrece la ciudadanía argentina por inversión",
+   "link": "https://www.infobae.com/economia/2026/12/29/aumento-el-precio-del-pasaporte-dorado-cuanto-cuesta-el-plan-que-ofrece-la-ciudadania-argentina-por-inversion/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T21:56:34+00:00"
+  },
+  {
+   "title": "YPF y sus prevén invertir u$s4.500 millones en 2027 para Argentina LNG",
+   "link": "https://www.iprofesional.com/energia/473684-ypf-y-sus-socios-preven-invertir-4500-millones-dolares-en-2027-para-argentina-lng",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T21:51:00+00:00"
+  },
+  {
+   "title": "New Stratus Energy amplía su apuesta petrolera en Venezuela y busca destrabar negocio en Colombia",
+   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/new-stratus-energy-amplia-su-apuesta-petrolera-en-venezuela-y-busca-destrabar-negocio-en-colombia/",
+   "source": "Bloomberg Línea",
+   "pubDate": "2026-12-29T21:46:20+00:00"
+  },
+  {
+   "title": "El riesgo país volvió a superar los 800 puntos y el Banco Central no compró dólares por tercer día consecutivo",
+   "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-volvio-a-superar-los-800-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T21:32:25+00:00"
+  },
+  {
+   "title": "El riesgo país de Argentina subió por tercer día consecutivo y volvió a superar los 800 puntos",
+   "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-de-argentina-sube-por-tercer-dia-consecutivo-y-vuelve-a-superar-los-800-puntos/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T21:27:52+00:00"
+  },
+  {
+   "title": "Las acciones operaron dispares frente a la tendencia negativa de Wall Street",
+   "link": "https://www.infobae.com/economia/2026/12/29/las-acciones-argentinas-repuntan-a-pesar-de-la-tendencia-negativa-de-wall-street/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T21:27:39+00:00"
+  },
+  {
+   "title": "Cuánto cobra un cajero de supermercado Coto, Carrefour y Jumbo en enero de 2027",
+   "link": "https://www.iprofesional.com/actualidad/473685-cuanto-cobra-cajero-de-supermercado-coto-carrefour-y-jumbo-enero-2027",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T21:24:00+00:00"
+  },
+  {
+   "title": "Cuba arrastra una deuda de u$s3.000 millones con la Argentina desde hace 53 años: qué podría cambiar tras el ataque de EEUU",
+   "link": "https://www.ambito.com/economia/cuba-arrastra-una-deuda-us3000-millones-la-argentina-hace-53-anos-que-podria-cambiar-el-ataque-eeuu-n6360685",
+   "source": "Ámbito",
+   "pubDate": "2026-12-29T20:50:00+00:00"
+  },
+  {
+   "title": "Votación falsa, “te mandé un código por error” y tarjeta  navideña con regalo trucho: 7 estafas que circularon por WhatsApp este año",
+   "link": "https://www.infobae.com/economia/2026/12/29/votacion-falsa-te-mande-un-codigo-por-error-y-tarjeta-navidena-con-regalo-trucho-7-estafas-que-circularon-por-whatsapp-este-ano/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T20:25:22+00:00"
+  },
+  {
+   "title": "Fusiones y adquisiciones en la Argentina: balance 2026 y qué esperar el año próximo",
+   "link": "https://www.iprofesional.com/energia/473677-fusiones-y-adquisiciones-en-la-argentina-balance-2026-y-que-esperar-el-2027",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T20:10:00+00:00"
+  },
+  {
+   "title": "En qué acciones, bonos y CEDEARs invertir según el nivel de riesgo que se quiera asumir",
+   "link": "https://www.iprofesional.com/finanzas/473253-inversiones-segun-perfil-cuanto-podes-ganar-perder-conviene-elegir-diciembre-2026",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T20:04:00+00:00"
+  },
+  {
+   "title": "Justicia inhibe los bienes de Adorni y le prohíbe salir de Argentina por presunta evasión",
+   "link": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
+   "source": "Bloomberg Línea",
+   "pubDate": "2026-12-29T19:53:31+00:00"
+  },
+  {
+   "title": "Dólar, inflación y actividad: qué consultoras acertaron y cuáles erraron sus pronósticos",
+   "link": "https://www.iprofesional.com/finanzas/473666-dolar-inflacion-y-actividad-que-consultoras-acertaron-y-cuales-erraron-sus-pronosticos",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T19:51:00+00:00"
+  },
+  {
+   "title": "El rulo del dólar volvió a ser negocio y esto se puede ganar hoy cada u$s1.000",
+   "link": "https://www.iprofesional.com/finanzas/473548-cuantos-pesos-se-pueden-ganar-haciendo-el-rulo-del-dolar-con-1000-dolares",
+   "source": "iProfesional",
+   "pubDate": "2026-12-29T19:45:00+00:00"
+  },
+  {
+   "title": "“A la gente le va mal porque trabaja pocas horas”: la polémica frase de un empresario cordobés sobre la situación económica",
+   "link": "https://www.infobae.com/economia/2026/12/29/a-la-gente-le-va-mal-porque-trabaja-pocas-horas-la-polemica-frase-de-un-empresario-cordobes-sobre-la-situacion-economica/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T19:44:44+00:00"
+  },
+  {
+   "title": "Industria farmacéutica: producción, ventas y exportaciones en alza pese al freno del resto del sector manufacturero",
+   "link": "https://www.infobae.com/economia/2026/12/29/industria-farmaceutica-produccion-ventas-y-exportaciones-en-alza-pese-al-freno-del-resto-del-sector-manufacturero/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T19:01:49+00:00"
+  },
+  {
+   "title": "Aerolíneas Argentinas desvía sus vuelos a Miami para evitar el espacio aéreo cubano",
+   "link": "https://www.infobae.com/economia/2026/12/29/aerolineas-argentinas-desvia-sus-vuelos-a-miami-para-evitar-el-espacio-aereo-cubano/",
+   "source": "Infobae",
+   "pubDate": "2026-12-29T18:32:35+00:00"
+  },
+  {
    "title": "La inflación de la zona euro se desaceleró, pero la energía se disparó 18% y los alimentos subieron 5,1%",
    "link": "https://www.ambito.com/economia/la-inflacion-la-zona-euro-se-desacelero-pero-la-energia-se-disparo-18-y-los-alimentos-subieron-51-n6360642",
    "source": "Ámbito",
    "pubDate": "2026-12-29T17:49:00+00:00"
   },
   {
-   "title": "De cuánto serán las Pensiones No Contributivas de ANSES en enero 2027",
-   "link": "https://www.infobae.com/economia/2026/12/29/de-cuanto-seran-las-pensiones-no-contributivas-de-anses-en-enero-2027/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T17:13:57+00:00"
+   "title": "Empleadas domésticas en enero de 2027: cuánto cobrarán por hora y por mes",
+   "link": "https://www.clarin.com/economia/empleadas-domesticas-enero-2027-cobraran-hora-mes_0_iIcLiDoX17.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-29T17:32:10+00:00"
   },
   {
-   "title": "Una convocatoria para cubrir unos 100 puestos de trabajo generó dos cuadras de fila: qué requisitos pedían",
-   "link": "https://www.infobae.com/economia/2026/12/29/una-convocatoria-para-cubrir-unos-100-puestos-de-trabajo-genero-dos-cuadras-de-fila-que-requisitos-pedian/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T17:04:07+00:00"
+   "title": "El Gobierno se reunió con bonistas que reclaman US$ 1.600 millones y negocia un acuerdo para terminar el juicio",
+   "link": "https://www.clarin.com/economia/gobierno-reunio-bonistas-reclaman-us-1600-millones-negocia-acuerdo-terminar-juicio_0_lFjE4iVQAc.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-29T17:03:06+00:00"
   },
   {
-   "title": "Aumenta el colectivo en la Provincia de Buenos Aires y en CABA: a cuánto llegará el boleto mínimo desde enero",
-   "link": "https://www.infobae.com/economia/2026/12/29/aumenta-el-colectivo-en-la-provincia-de-buenos-aires-y-en-caba-a-cuanto-llegara-el-boleto-minimo-desde-enero/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T16:51:19+00:00"
+   "title": "Hackearon a Ripio: cómo detectó el ataque con inteligencia artificial y qué pasó con el dinero de sus usuarios",
+   "link": "https://www.clarin.com/economia/hackearon-ripio-principales-billeteras-cripto-argentina-usuarios-llevan-36-horas-poder-retirar-dinero_0_S5fjihSUcL.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-29T16:52:16+00:00"
   },
   {
-   "title": "Las acciones argentinas repuntan a pesar de la tendencia negativa de Wall Street",
-   "link": "https://www.infobae.com/economia/2026/12/29/las-acciones-argentinas-repuntan-a-pesar-de-la-tendencia-negativa-de-wall-street/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T16:37:38+00:00"
+   "title": "Dos escenarios para 2027: despejar la incertidumbre dependerá de la fortaleza política y de un giro que priorice la actividad por sobre la desinflación",
+   "link": "https://www.clarin.com/economia/escenarios-2027-despejar-incertidumbre-dependera-fortaleza-politica-giro-priorice-actividad-desinflacion_0_cjrjGTUE5t.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-29T16:27:14+00:00"
   },
   {
-   "title": "Retenciones al agro: qué cambia desde enero y cuánto le costará al Estado la baja gradual que anunció Milei",
-   "link": "https://www.infobae.com/economia/2026/12/29/retenciones-al-agro-que-cambia-desde-enero-y-cuanto-le-costara-al-estado-la-baja-gradual-que-anuncio-milei/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T16:37:11+00:00"
+   "title": "El Gobierno fijó un plazo mínimo de cinco años para volver al Estado para quienes acepten un retiro voluntario",
+   "link": "https://www.clarin.com/economia/gobierno-fijo-plazo-minimo-anos-volver-estado-acepten-retiro-voluntario_0_kX0YPYjpUl.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-29T15:32:35+00:00"
   },
   {
-   "title": "Milei endureció los controles para recontratar empleados públicos desvinculados",
-   "link": "https://www.infobae.com/economia/2026/12/29/milei-endurecio-los-controles-para-recontratar-empleados-publicos-desvinculados/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T16:34:57+00:00"
-  },
-  {
-   "title": "Nu, Sura y Femsa: Jefferies recomienda estas 20 acciones para invertir en América Latina en 2027",
-   "link": "https://www.bloomberglinea.com/mercados/nu-sura-y-femsa-jefferies-recomienda-estas-20-acciones-para-invertir-en-america-latina-en-2027/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-29T16:33:06+00:00"
-  },
-  {
-   "title": "Regúnaga advirtió por la caída del consumo mientras crecen las exportaciones de carne",
-   "link": "https://www.iprofesional.com/economia/473642-carne-vacuna-regunaga-analizo-exportaciones-y-consumo-interno",
-   "source": "iProfesional",
-   "pubDate": "2026-12-29T16:18:00+00:00"
-  },
-  {
-   "title": "El riesgo país de Argentina sube por tercer día consecutivo y vuelve a superar los 800 puntos",
-   "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-de-argentina-sube-por-tercer-dia-consecutivo-y-vuelve-a-superar-los-800-puntos/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T16:01:38+00:00"
-  },
-  {
-   "title": "Cuánto cobrarán las empleadas domésticas en enero 2027",
-   "link": "https://www.infobae.com/economia/2026/12/29/cuanto-cobraran-las-empleadas-domesticas-en-enero-2027/",
-   "source": "Infobae",
-   "pubDate": "2026-12-29T16:00:39+00:00"
-  },
-  {
-   "title": "Colombia facilitará la importación de paneles solares: los cambios que ordenó De la Espriella",
-   "link": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-facilitara-la-importacion-de-paneles-solares-los-cambios-que-ordeno-de-la-espriella/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-29T15:45:22+00:00"
-  },
-  {
-   "title": "La fábrica de aviones FADEA se une a la Fuerza Aérea para recuperar los Hércules",
-   "link": "https://www.iprofesional.com/negocios/473637-la-fabrica-de-aviones-fadea-se-ocupara-de-recuperar-los-hercules",
-   "source": "iProfesional",
-   "pubDate": "2026-12-29T15:30:00+00:00"
+   "title": "En plena cosecha, el productor necesitó un 42% más de trigo para comprar gasoil que hace un año",
+   "link": "https://www.clarin.com/rural/plena-cosecha-productor-necesito-42-trigo-comprar-gasoil-hace-ano_0_qM3nvVdYTV.html",
+   "source": "Clarín",
+   "pubDate": "2026-12-29T15:31:57+00:00"
   },
   {
    "title": "La IA deja sin trabajo a los padres: los agentes compraron regalos navideños",
@@ -92,100 +182,10 @@
    "pubDate": "2026-12-29T15:06:27+00:00"
   },
   {
-   "title": "Wall Street opera con pocos cambios tras ataque a Cuba y tensiones comerciales con China",
-   "link": "https://www.bloomberglinea.com/mercados/wall-street-opera-con-pocos-cambios-tras-ataque-a-cuba-y-tensiones-comerciales-con-china/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-29T14:44:21+00:00"
-  },
-  {
-   "title": "Un rubro da la sorpresa y Milei anotaría inflación más baja en casi 10 años para diciembre",
-   "link": "https://www.iprofesional.com/economia/473561-milei-esta-por-anotar-la-inflacion-mas-baja-en-10-anos-para-diciembre",
-   "source": "iProfesional",
-   "pubDate": "2026-12-29T14:30:00+00:00"
-  },
-  {
-   "title": "Los rusos se suman a la depredación y más de 300 buques extranjeros rondan Mar Argentino",
-   "link": "https://www.iprofesional.com/negocios/473628-pesca-buques-rusos-se-suman-a-la-depredacion-de-mar-argentino",
-   "source": "iProfesional",
-   "pubDate": "2026-12-29T14:22:00+00:00"
-  },
-  {
-   "title": "El Gobierno habilitó para 2027 subsidios adicionales de hasta el 25% en las tarifas de luz y gas",
+   "title": "De cara a las elecciones, Milei abre la puerta a subsidios de hasta el 75% para la luz y el gas",
    "link": "https://www.clarin.com/economia/gobierno-habilito-2027-subsidios-adicionales-25-tarifas-luz-gas_0_c19eEaNP3l.html",
    "source": "Clarín",
    "pubDate": "2026-12-29T14:18:14+00:00"
-  },
-  {
-   "title": "La industria textil acumula una caída del 17% en 2026, pese a encadenar dos rebotes mensuales consecutivos",
-   "link": "https://www.ambito.com/economia/la-industria-textil-acumula-una-caida-del-17-2026-pese-encadenar-dos-rebotes-mensuales-consecutivos-n6360369",
-   "source": "Ámbito",
-   "pubDate": "2026-12-29T14:15:00+00:00"
-  },
-  {
-   "title": "Cuba posee una de las mayores reservas de cobalto del mundo: qué importancia tiene para EE.UU.",
-   "link": "https://www.iprofesional.com/energia/473621-cuales-son-los-minerales-criticos-que-tiene-cuba-y-le-interesan-a-estados-unidos",
-   "source": "iProfesional",
-   "pubDate": "2026-12-29T14:15:00+00:00"
-  },
-  {
-   "title": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
-   "link": "https://www.clarin.com/economia/dolar-volvio-perder-inflacion-mejor-inversion-2026-gano-aposto-pesos_0_2YVPxtfqM6.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-29T14:06:13+00:00"
-  },
-  {
-   "title": "Enero llega con aumentos en colectivos, alquileres, prepagas y otros servicios: cómo impactará en el bolsillo",
-   "link": "https://www.ambito.com/economia/enero-llega-aumentos-colectivos-alquileres-prepagas-y-otros-servicios-como-impactara-el-bolsillo-n6359205",
-   "source": "Ámbito",
-   "pubDate": "2026-12-29T14:05:00+00:00"
-  },
-  {
-   "title": "Wall Street tras el ataque a Cuba: cómo reaccionó el S&P 500 ante nueve conflictos militares",
-   "link": "https://www.bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-29T13:59:15+00:00"
-  },
-  {
-   "title": "Jubilados y pensionados ANSES: los nuevos montos de enero, el bono y las fechas de cobro",
-   "link": "https://www.iprofesional.com/economia/473617-jubilados-anses-cuanto-cuando-cobra-enero-2027-aumento-bono",
-   "source": "iProfesional",
-   "pubDate": "2026-12-29T13:34:00+00:00"
-  },
-  {
-   "title": "Comienza en enero la reducción de retenciones al campo: así quedan las nuevas alícuotas para soja, maíz, girasol y sorgo",
-   "link": "https://www.ambito.com/economia/comienza-enero-la-reduccion-retenciones-al-campo-asi-quedan-las-nuevas-alicuotas-n6360527",
-   "source": "Ámbito",
-   "pubDate": "2026-12-29T13:29:00+00:00"
-  },
-  {
-   "title": "Pauny vendió los dos tractores que fabricó para pagar deudas salariales a los trabajadores: ya abonaron $263.500 a cada empleado",
-   "link": "https://www.clarin.com/rural/pauny-vendio-tractores-fabrico-pagar-deudas-salariales-trabajadores-abonaron-263500-empleado_0_cWQHrusiGp.html",
-   "source": "Clarín",
-   "pubDate": "2026-12-29T13:24:52+00:00"
-  },
-  {
-   "title": "México se aproxima a cerrar el año con déficit petrolero récord",
-   "link": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-aproxima-a-cerrar-el-ano-con-deficit-petrolero-record/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-29T13:05:17+00:00"
-  },
-  {
-   "title": "Extienden a 2027 el programa que elimina contribuciones patronales por contratar beneficiarios de planes",
-   "link": "https://www.ambito.com/economia/extienden-2027-el-programa-que-elimina-contribuciones-patronales-contratar-beneficiarios-planes-n6360504",
-   "source": "Ámbito",
-   "pubDate": "2026-12-29T12:20:00+00:00"
-  },
-  {
-   "title": "Promulgan la ley que aprueba la adhesión al Tratado de Cooperación en Materia de Patentes",
-   "link": "https://www.ambito.com/economia/promulgan-la-ley-que-aprueba-la-adhesion-al-tratado-cooperacion-materia-patentes-n6360498",
-   "source": "Ámbito",
-   "pubDate": "2026-12-29T12:12:01+00:00"
-  },
-  {
-   "title": "El Gobierno activa el plan de venta de ciudadanía: aporte de u$s500.000, compra de un bono y promoción familiar",
-   "link": "https://www.ambito.com/economia/el-gobierno-activa-el-plan-venta-ciudadania-aporte-us500000-compra-un-bono-y-promocion-familiar-n6360475",
-   "source": "Ámbito",
-   "pubDate": "2026-12-29T11:50:00+00:00"
   }
  ]
 }
