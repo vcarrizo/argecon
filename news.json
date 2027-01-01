@@ -3,14 +3,39 @@
   "Ámbito",
   "iProfesional",
   "Infobae",
+  "Clarín",
   "Bloomberg Línea"
  ],
  "items": [
+  {
+   "title": "Las importaciones de China ganan terreno: las compras de autos crecieron más de 1.600% desde 2023",
+   "link": "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735",
+   "source": "Ámbito",
+   "pubDate": "2027-01-01T21:54:00+00:00"
+  },
+  {
+   "title": "Sin un “plan platita”, el Gobierno apuesta al repunte de uno de los principales motores económicos para impulsar la actividad",
+   "link": "https://www.infobae.com/economia/2027/01/01/sin-un-plan-platita-el-gobierno-apuesta-al-repunte-de-uno-de-los-principales-motores-economicos-para-impulsar-la-actividad/",
+   "source": "Infobae",
+   "pubDate": "2027-01-01T21:10:37+00:00"
+  },
+  {
+   "title": "Es uno de los instrumentos en pesos más rendidores contra la inflación y su uso se multiplicó en 2026: cómo funciona",
+   "link": "https://www.infobae.com/economia/2027/01/01/es-uno-de-los-instrumentos-en-pesos-mas-rendidores-contra-la-inflacion-y-su-uso-se-multiplico-en-2026-como-funciona/",
+   "source": "Infobae",
+   "pubDate": "2027-01-01T19:52:30+00:00"
+  },
   {
    "title": "Las importaciones de bienes de consumo y autos desde China se duplicaron respecto de 2023",
    "link": "https://www.infobae.com/economia/2027/01/01/las-importaciones-de-bienes-de-consumo-y-autos-desde-china-se-duplicaron-respecto-de-2023/",
    "source": "Infobae",
    "pubDate": "2027-01-01T17:45:45+00:00"
+  },
+  {
+   "title": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta",
+   "link": "https://www.clarin.com/economia/hackeo-empresa-procesa-pagos-visa-mastercard-american-express-paso-paso-hacer-bloquearon-tarjeta_0_VgSbreI7Cm.html",
+   "source": "Clarín",
+   "pubDate": "2027-01-01T17:44:07+00:00"
   },
   {
    "title": "Donald Trump elevó al 35% los aranceles a la industria automotriz canadienses y reaviva la guerra comercial",
@@ -25,7 +50,13 @@
    "pubDate": "2027-01-01T15:52:42+00:00"
   },
   {
-   "title": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1,6 millones en dos años",
+   "title": "El oro cerró su peor año desde 2013: qué pasó y por qué preocupa a la minería argentina",
+   "link": "https://www.clarin.com/energia-y-mineria/oro-cerro-peor-ano-2013-paso-preocupa-mineria-argentina_0_qwSWhm36n4.html",
+   "source": "Clarín",
+   "pubDate": "2027-01-01T15:41:29+00:00"
+  },
+  {
+   "title": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1.600 millones en dos años",
    "link": "https://www.ambito.com/economia/arranca-la-baja-retenciones-gradual-el-campo-el-costo-fiscal-superara-los-us16-millones-dos-anos-n6361662",
    "source": "Ámbito",
    "pubDate": "2027-01-01T15:31:00+00:00"
@@ -97,18 +128,6 @@
    "pubDate": "2027-01-01T12:00:00+00:00"
   },
   {
-   "title": "A cuánto puede llegar el dólar en enero sin que intervenga el Gobierno, según la nueva banda cambiaria",
-   "link": "https://www.infobae.com/economia/2027/01/01/a-cuanto-puede-llegar-el-dolar-en-enero-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/",
-   "source": "Infobae",
-   "pubDate": "2027-01-01T11:54:24+00:00"
-  },
-  {
-   "title": "Cuáles fueron los destinos más elegidos para pasar Año Nuevo",
-   "link": "https://www.infobae.com/economia/2027/01/01/cuales-fueron-los-destinos-mas-elegidos-para-pasar-ano-nuevo/",
-   "source": "Infobae",
-   "pubDate": "2027-01-01T11:51:06+00:00"
-  },
-  {
    "title": "Industria argentina: qué sectores crecieron y cuáles perdieron más actividad",
    "link": "https://www.iprofesional.com/economia/473455-industria-argentina-que-sectores-crecieron-y-cuales-perdieron-mas-actividad",
    "source": "iProfesional",
@@ -139,12 +158,6 @@
    "pubDate": "2027-01-01T08:00:00+00:00"
   },
   {
-   "title": "La IA ampliará la automatización, pero las fábricas sin humanos aún están lejos: Siemens",
-   "link": "https://www.bloomberglinea.com/negocios/la-ia-ampliara-la-automatizacion-pero-las-fabricas-sin-humanos-aun-estan-lejos-siemens/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2027-01-01T03:00:00+00:00"
-  },
-  {
    "title": "Alerta por las cuentas provinciales: proyectan mayores presiones y déficit financiero en pleno año electoral",
    "link": "https://www.ambito.com/economia/alerta-las-cuentas-provinciales-proyectan-mayores-presiones-y-deficit-financiero-pleno-ano-electoral-n6361067",
    "source": "Ámbito",
@@ -169,22 +182,10 @@
    "pubDate": "2026-12-31T15:26:00+00:00"
   },
   {
-   "title": "Dólares del campo: la liquidación se disparó 183% y anotó el segundo mejor diciembre en 25 años",
-   "link": "https://www.ambito.com/economia/dolares-del-campo-la-liquidacion-se-disparo-183-y-anoto-el-segundo-mejor-diciembre-25-anos-n6361375",
-   "source": "Ámbito",
-   "pubDate": "2026-12-31T13:13:41+00:00"
-  },
-  {
-   "title": "Qué porcentaje de la cartera dolarizar rumbo a las elecciones, según Martín de la Fuente",
-   "link": "https://www.bloomberglinea.com/latinoamerica/argentina/que-porcentaje-de-la-cartera-dolarizar-rumbo-a-las-elecciones-segun-martin-de-la-fuente/",
+   "title": "Bonos argentinos retroceden en Wall Street este lunes y rebota el riesgo país",
+   "link": "https://www.bloomberglinea.com/latinoamerica/argentina/bonos-argentinos-retroceden-en-wall-street-este-lunes-y-rebota-el-riesgo-pais/",
    "source": "Bloomberg Línea",
-   "pubDate": "2026-12-31T10:00:00+00:00"
-  },
-  {
-   "title": "El legado de Jonathan Heath: un Banxico más comunicativo y consistencia monetaria",
-   "link": "https://www.bloomberglinea.com/latinoamerica/mexico/el-legado-de-jonathan-heath-tenacidad-por-un-banxico-mas-comunicativo-y-consistencia-monetaria/",
-   "source": "Bloomberg Línea",
-   "pubDate": "2026-12-31T10:00:00+00:00"
+   "pubDate": "2026-12-07T18:02:18+00:00"
   }
  ]
 }
